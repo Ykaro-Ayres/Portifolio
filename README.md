@@ -1,28 +1,26 @@
-# Portfólio Profissional – Ykaro Souza
+# Portfólio — Ykaro Souza
 
-🚀 Bem-vindo ao meu portfólio!  
-Aqui você encontrará informações sobre minha trajetória como **Cientista de Dados**, projetos realizados, certificações, habilidades e formas de contato.
+Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e machine learning.
 
-> 💡 _"Dados não são apenas números. São caminhos para decisões mais inteligentes."_  
+🔗 **Site:** https://ykaro-ayres.github.io/Portifolio/
 
----
+## Destaques
 
-## 👨‍💻 Sobre Mim
+- **Dashboard gerencial de vendas** (Power BI) — receita, ticket médio, conversão e desempenho por canal de aquisição
+- **Investimentos no Tesouro Direto** (Power BI) — valor e quantidade por tipo de título, 2002–2025
+- **Site institucional conceitual** — front-end simples, limpo e funcional
+- **English GO** — app Android de inglês com lições offline (React, TypeScript, Capacitor). [Repositório](https://github.com/Ykaro-Ayres/english-go)
+- **Nexora** — plataforma de comércio autônomo com agentes de IA (em desenvolvimento)
 
-Sou um profissional movido pela curiosidade e pela missão de **transformar dados em valor estratégico**. Com habilidades em Python, SQL, Power BI e Machine Learning, atuo no desenvolvimento de soluções que unem análise de dados e visualização impactante.
+## Tecnologias do site
 
----
+- HTML5, CSS3 e JavaScript puro (sem build)
+- Layout responsivo e acessível (navegação por teclado, link "pular para o conteúdo")
+- Vídeos otimizados com capa e reprodução automática ao entrar na tela
+- Tags Open Graph para prévia ao compartilhar no LinkedIn/WhatsApp
+- Deploy no GitHub Pages
 
-## 🌐 Acesse o Portfólio Online
+## Contato
 
-🔗 [Clique aqui para ver o site ao vivo] https://ykaro-ayres.github.io/Portifolio/
-
-
----
-
-## 🧠 Tecnologias Utilizadas
-
-- HTML5 + CSS3
-- JavaScript (carrossel e interação)
-- Responsividade mobile
-- GitHub Pages (deploy)
+- LinkedIn: https://www.linkedin.com/in/ykaro-souza-81953a337
+- GitHub: https://github.com/Ykaro-Ayres
