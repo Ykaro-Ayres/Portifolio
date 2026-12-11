@@ -1,0 +1,38 @@
+name: Captura dashboard SQL
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/sql-screenshot.yml'
+permissions:
+  contents: write
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Capturar dashboard
+        run: |
+          mkdir -p assets
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          const browser = await chromium.launch({headless:true});
+          const page = await browser.newPage({viewport:{width:1280,height:674},deviceScaleFactor:1});
+          await page.goto('https://ykaro-ayres.github.io/Inteligencia_comercial_sql/',{waitUntil:'networkidle'});
+          await page.locator('#kpis .kpi').first().waitFor();
+          await page.screenshot({path:'assets/inteligencia-comercial-capa.png'});
+          await browser.close();
+          JS
+      - name: Publicar captura
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/inteligencia-comercial-capa.png
+          git diff --cached --quiet || git commit -m "Atualiza screenshot do dashboard SQL"
+          git pull --rebase
+          git push
