@@ -6,6 +6,7 @@ Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e mach
 
 ## Destaques
 
+- **Análise de e-commerce Olist** (Python, pandas, Plotly) — 99 mil pedidos: logística, avaliações, pagamentos e segmentação RFM. [Dashboard](https://ykaro-ayres.github.io/olist-analise/) · [Repositório](https://github.com/Ykaro-Ayres/olist-analise)
 - **Dashboard gerencial de vendas** (Power BI) — receita, ticket médio, conversão e desempenho por canal de aquisição
 - **Investimentos no Tesouro Direto** (Power BI) — valor e quantidade por tipo de título, 2002–2025
 - **Site institucional conceitual** — front-end simples, limpo e funcional
