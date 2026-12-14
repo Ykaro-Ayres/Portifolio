@@ -13,7 +13,6 @@ Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e mach
 - **Investimentos no Tesouro Direto** (Power BI) — valor e quantidade por tipo de título, 2002–2025
 - **Site institucional conceitual** — front-end simples, limpo e funcional
 - **English GO** — app Android de inglês com lições offline (React, TypeScript, Capacitor). [Repositório](https://github.com/Ykaro-Ayres/english-go)
-- **Nexora** — plataforma de comércio autônomo com agentes de IA (em desenvolvimento)
 
 ## Tecnologias do site
 
