@@ -8,7 +8,8 @@ Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e mach
 
 - **Análise de e-commerce Olist** (Python, pandas, Plotly) — 99 mil pedidos: logística, avaliações, pagamentos e segmentação RFM. [Dashboard](https://ykaro-ayres.github.io/olist-analise/) · [Repositório](https://github.com/Ykaro-Ayres/olist-analise)
 - **Bolsa brasileira: risco × retorno** (Python, GitHub Actions, Plotly) — Ibovespa, dólar, CDI e ações da B3, com faixa de cotações e atualização automática. [Dashboard](https://ykaro-ayres.github.io/mercado-b3/) · [Repositório](https://github.com/Ykaro-Ayres/mercado-b3)
-- **Dashboard gerencial de vendas** (Power BI) — receita, ticket médio, conversão e desempenho por canal de aquisição
+- **Clima no Brasil, 2007–2026** (Python, statsmodels, D3.js) — 20 anos de dados de 704 estações do INMET cruzados com queimadas, desmatamento e uso do solo. [Página interativa](https://ykaro-ayres.github.io/clima-brasil/) · [Repositório](https://github.com/Ykaro-Ayres/clima-brasil)
+- **Inteligência Comercial com SQL** (PostgreSQL, CTEs, window functions) — modelagem relacional e dashboard web. [Dashboard](https://ykaro-ayres.github.io/Inteligencia_comercial_sql/) · [Repositório](https://github.com/Ykaro-Ayres/Inteligencia_comercial_sql)
 - **Investimentos no Tesouro Direto** (Power BI) — valor e quantidade por tipo de título, 2002–2025
 - **Site institucional conceitual** — front-end simples, limpo e funcional
 - **English GO** — app Android de inglês com lições offline (React, TypeScript, Capacitor). [Repositório](https://github.com/Ykaro-Ayres/english-go)
@@ -17,7 +18,8 @@ Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e mach
 ## Tecnologias do site
 
 - HTML5, CSS3 e JavaScript puro (sem build)
-- Layout responsivo e acessível (navegação por teclado, link "pular para o conteúdo")
+- Tema escuro, layout responsivo e acessível (navegação por teclado, link "pular para o conteúdo")
+- Filtros de projetos por tecnologia e de certificações por área
 - Vídeos otimizados com capa e reprodução automática ao entrar na tela
 - Tags Open Graph para prévia ao compartilhar no LinkedIn/WhatsApp
 - Deploy no GitHub Pages
