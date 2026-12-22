@@ -6,6 +6,7 @@ Portfólio de **Analista & Cientista de Dados** — Python, SQL, Power BI e mach
 
 ## Destaques
 
+- **Radar do Crédito** (Python, GitHub Actions, JavaScript) — inadimplência das famílias com dados do Banco Central, defasagem da Selic e simulador de cenários. [Dashboard](https://ykaro-ayres.github.io/radar-credito/) · [Repositório](https://github.com/Ykaro-Ayres/radar-credito)
 - **Análise de e-commerce Olist** (Python, pandas, Plotly) — 99 mil pedidos: logística, avaliações, pagamentos e segmentação RFM. [Dashboard](https://ykaro-ayres.github.io/olist-analise/) · [Repositório](https://github.com/Ykaro-Ayres/olist-analise)
 - **Bolsa brasileira: risco × retorno** (Python, GitHub Actions, Plotly) — Ibovespa, dólar, CDI e ações da B3, com faixa de cotações e atualização automática. [Dashboard](https://ykaro-ayres.github.io/mercado-b3/) · [Repositório](https://github.com/Ykaro-Ayres/mercado-b3)
 - **Clima no Brasil, 2007–2026** (Python, statsmodels, D3.js) — 20 anos de dados de 704 estações do INMET cruzados com queimadas, desmatamento e uso do solo. [Página interativa](https://ykaro-ayres.github.io/clima-brasil/) · [Repositório](https://github.com/Ykaro-Ayres/clima-brasil)

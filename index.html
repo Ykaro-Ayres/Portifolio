@@ -103,7 +103,7 @@
 <footer class="foot"><span>© 2026 Ykaro Souza</span><span>Analista &amp; Cientista de Dados</span><a href="#inicio">Voltar ao topo ↑</a></footer>
 
 <div class="peek" id="peek" aria-hidden="true"></div>
-<noscript><p style="padding:20px">Projetos: <a href="https://ykaro-ayres.github.io/apex-p1-experience/">APEX Experience</a> · <a href="https://ykaro-ayres.github.io/clima-brasil/">Clima no Brasil</a> · <a href="https://ykaro-ayres.github.io/olist-analise/">Olist</a> · <a href="https://ykaro-ayres.github.io/mercado-b3/">Bolsa B3</a> · <a href="https://ykaro-ayres.github.io/Inteligencia_comercial_sql/">Inteligência Comercial SQL</a> · <a href="https://github.com/Ykaro-Ayres/english-go">English GO</a></p></noscript>
+<noscript><p style="padding:20px">Projetos: <a href="https://ykaro-ayres.github.io/apex-p1-experience/">APEX Experience</a> · <a href="https://ykaro-ayres.github.io/clima-brasil/">Clima no Brasil</a> · <a href="https://ykaro-ayres.github.io/radar-credito/">Radar do Crédito</a> · <a href="https://ykaro-ayres.github.io/olist-analise/">Olist</a> · <a href="https://ykaro-ayres.github.io/mercado-b3/">Bolsa B3</a> · <a href="https://ykaro-ayres.github.io/Inteligencia_comercial_sql/">Inteligência Comercial SQL</a> · <a href="https://github.com/Ykaro-Ayres/english-go">English GO</a></p></noscript>
 
 <script>
 {
@@ -121,6 +121,12 @@ const P = [
     k:['+0,30 °C','de aquecimento por década na média dos estados; seca na estação de fogo associada a mais focos de calor'],
     s:['Python','pandas','statsmodels','D3.js','Streamlit'],
     l:[['Explorar análise ↗','https://ykaro-ayres.github.io/clima-brasil/'],['Código e notebook ↗','https://github.com/Ykaro-Ayres/clima-brasil']] },
+  { id:'radar', t:'Radar do|Crédito', tag:'Python', cat:'Análise financeira · Risco de crédito',
+    vid:'assets/radar_credito.mp4', img:'assets/radar_credito-capa.webp',
+    d:['Quanto as famílias brasileiras têm em atraso, e por quê? Dashboard com dados do Banco Central desde 2015 que separa o efeito da taxa de inadimplência do crescimento da carteira e compara quatro linhas de crédito.','O usuário testa a defasagem entre a Selic e a inadimplência e simula cenários com impacto em reais. Um robô no GitHub Actions coleta e valida os dados do mês e publica o site sozinho, e o projeto documenta as limitações da análise.'],
+    k:['R$ 289 bi','estimados em operações das famílias com atraso acima de 90 dias em out/2026, 34% a mais em um ano'],
+    s:['Python','API do Banco Central','GitHub Actions','JavaScript','SVG'],
+    l:[['Abrir dashboard ↗','https://ykaro-ayres.github.io/radar-credito/'],['Código ↗','https://github.com/Ykaro-Ayres/radar-credito']] },
   { id:'olist', t:'E‑commerce|Olist', tag:'Python', cat:'Análise de dados · E-commerce',
     vid:'assets/olist_analise.mp4', img:'assets/olist_analise-capa.webp',
     d:['99 mil pedidos reais de um marketplace brasileiro (2017–2018), cruzando vendas, logística, avaliações, pagamentos e clientes. Pipeline em Python que limpa e une 8 tabelas, com notebook documentado e dashboard interativo.','Mesmo com o mesmo tempo de entrega, o pedido atrasado perde até 1,8 ponto de nota: o cliente avalia a promessa, não a velocidade. A segmentação RFM mostra que 97% compram uma única vez.'],
